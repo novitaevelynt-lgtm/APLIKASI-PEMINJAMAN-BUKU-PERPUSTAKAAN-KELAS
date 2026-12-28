@@ -115,7 +115,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <div class="login-container hover-timbul">
         <div class="text-center mb-2">
-            <img src="" alt="Logo Perpustakaan" class="login-logo">
+            <img src="logo perpustakaan.jpg" alt="Logo Perpustakaan" class="login-logo">
         </div>
 
         <h2 class="text-center fw-bold mb-1 fs-4 text-gold-dark">LOGIN</h2>
