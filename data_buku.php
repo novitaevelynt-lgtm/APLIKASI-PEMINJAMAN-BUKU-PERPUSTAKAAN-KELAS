@@ -82,7 +82,7 @@ $kolomAksi = $isPetugas ? 7 : 6;
     <header class="bg-white border-b border-amber-200 px-6 py-3 flex items-center justify-between shadow-sm relative z-20">
         <div class="flex items-center space-x-4">
             <div class="w-12 h-12 bg-gold-soft rounded-lg flex items-center justify-center border border-gold overflow-hidden">
-                <img src="" alt="Logo" class="object-cover w-full h-full">
+                <img src="logo perpustakaan.jpg" alt="Logo" class="object-cover w-full h-full">
             </div>
             <h1 class="text-md md:text-lg font-bold text-gold-dark tracking-wide">APLIKASI PEMINJAMAN BUKU PERPUSTAKAAN KELAS</h1>
         </div>
